@@ -1,0 +1,96 @@
+body { font-family: sans-serif;
+    background: #fafafa;
+    margin: 20px; 
+}
+.contenedor { 
+    max-width: 800px; 
+    margin: auto; 
+    border: 4px solid red; 
+    padding: 10px; 
+}
+header { 
+    border: 3px solid red; 
+    text-align: center; 
+    padding: 10px; 
+    font-weight: bold; 
+}
+.cuerpo { 
+    display: flex; 
+    margin: 10px 0; 
+    gap: 10px; 
+}
+
+nav { 
+    border: 3px solid red; 
+    width: 30%; 
+    padding: 10px; 
+}
+nav h3 { 
+    text-align: center; 
+    margin-top: 0; 
+}
+nav a { 
+    display: block; 
+    text-align: center; 
+    background: #eee; border: 1px solid #aaa; 
+    color: black; padding: 8px; 
+    margin-bottom: 5px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+nav a:hover { 
+    background: #ddd; 
+}
+
+main { 
+    border: 3px solid red; 
+    width: 70%; 
+    padding: 15px; 
+    min-height: 250px; 
+}
+footer { border: 3px solid red; 
+    text-align: center; 
+    padding: 5px; 
+    font-weight: bold; 
+}
+
+.figuras { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px; 
+    margin-top: 15px; 
+}
+.figuras div { width: 100px; 
+    height: 60px; 
+    margin: auto; 
+    border: 1px solid #000; 
+}
+.bandera-h { 
+    background: linear-gradient(to bottom, red 33%, yellow 33%, yellow 66%, green 66%); 
+}
+.anidado { 
+    background: blue; 
+    position: relative; 
+}
+.anidado::after { content: '';
+    position: absolute; 
+    width: 40px;
+    height: 20px; 
+    background: orange; 
+    top: 20px; 
+    left: 30px; 
+}
+.bandera-v { 
+    background: linear-gradient(to right, green 33%, white 33%, white 66%, red 66%); 
+}
+.ovalo { 
+    background: lightgray; 
+    border-radius: 50% !important; 
+    border: 4px solid black !important; 
+}
+
+img{
+    width: 300px; 
+    height: 200px; 
+    align-items: center;
+}
